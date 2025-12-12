@@ -1,4 +1,4 @@
-# dopplercalc
+# Dopplercalc
 
 A small application for computing Doppler shifts for the ISS (Ameture Radio).
 
